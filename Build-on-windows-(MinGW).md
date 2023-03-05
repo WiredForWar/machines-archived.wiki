@@ -22,7 +22,9 @@ We're gonna use Qt Creator for now.
 
 ![image](https://user-images.githubusercontent.com/374839/222978029-dfd5af5d-c57f-44b1-b664-13f6e666fc58.png)
 
-## Clone the game sources
+## Get the game sources
+
+## Get the game assets
 
 ## Build the project
 
@@ -31,8 +33,19 @@ We're gonna use Qt Creator for now.
 In Qt Creator:
 File => Open file or project => (browse to the cloned repository) => CMakeLists.txt.
 
+Then check the MSYS2 kit and uncheck all the others (if any). Click "Configure Project". 
+
 ![image](https://user-images.githubusercontent.com/374839/222980974-5a1e6628-b7eb-4de9-9baf-80358183539b.png)
 
+After the initial configuration, open the Current Configuration tab and set:
+- `BUILD_WITH_ALURE` to `OFF`
+- `DEV_BUILD` also to `OFF`
+- `CMAKE_INSTALL_PREFIX` to the machines installation directory.
+
+Enable `install` target in the Build Steps below (open `Details` to do it).
+
 ![image](https://user-images.githubusercontent.com/374839/222981465-e4dba0da-5e60-4f3e-9954-6e04f98d00ba.png)
+
+Set the executable working directory to the machines install directory.
 
 ![image](https://user-images.githubusercontent.com/374839/222981487-ccfcae1c-c897-407e-b7ac-dbf0d25c8b32.png)
