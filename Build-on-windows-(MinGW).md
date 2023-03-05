@@ -24,7 +24,12 @@ We're gonna use Qt Creator for now.
 
 ## Get the game sources
 
+### Git
+### ZIP
+
 ## Get the game assets
+
+https://lordovervolt.com/machines
 
 ## Build the project
 
