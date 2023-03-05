@@ -24,6 +24,8 @@ We're gonna use Qt Creator for now.
 
 ## Get the game sources
 
+https://github.com/WiredForWar/machines/tree/kaffeine/dev-reverted-gfx
+
 ### Git
 ### ZIP
 
