@@ -21,3 +21,18 @@ We're gonna use Qt Creator for now.
 7. Setup the debugger (optional)
 
 ![image](https://user-images.githubusercontent.com/374839/222978029-dfd5af5d-c57f-44b1-b664-13f6e666fc58.png)
+
+## Clone the game sources
+
+## Build the project
+
+### Build in Qt Creator
+
+In Qt Creator:
+File => Open file or project => (browse to the cloned repository) => CMakeLists.txt.
+
+![image](https://user-images.githubusercontent.com/374839/222980974-5a1e6628-b7eb-4de9-9baf-80358183539b.png)
+
+![image](https://user-images.githubusercontent.com/374839/222981465-e4dba0da-5e60-4f3e-9954-6e04f98d00ba.png)
+
+![image](https://user-images.githubusercontent.com/374839/222981487-ccfcae1c-c897-407e-b7ac-dbf0d25c8b32.png)
