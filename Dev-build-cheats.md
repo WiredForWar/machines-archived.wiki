@@ -1,3 +1,5 @@
+The list of extra shortcuts which might be useful for debug (disabled in production builds).
+
 |Command|Shortcut|
 |-|-|
 |Toggle the fog of war|Ctrl+Shift+M|
