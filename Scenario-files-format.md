@@ -29,3 +29,12 @@
 - `EXPLOSION`
 - `SET_SCENARIO_FLAG`
 - `TASK_STATE`
+
+### EXPLOSION
+`EXPLOSION AT <integer X> <integer Y> RANGE <integer> DAMAGE <integer> SIZE <integer>`
+
+### SET_SCENARIO_FLAG
+`SET_SCENARIO_FLAG NAME <string>`
+
+### TASK_STATE
+`TASK_STATE NUMBER <integer> [OPEN|COMPLETE]`
