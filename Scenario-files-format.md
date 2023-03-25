@@ -16,6 +16,10 @@
 - `ALL`
 - `NOT`
 
+### UNIT_COUNT
+
+`LOW_UNIT_COUNT/HIGH_UNIT_COUNT <keyName> RACE <race> <number> <objectType> [<hwLevel>] [<subType>] [<weaponCombo>]`
+
 ## Actions
 - `REINFORCEMENTS`
 - `VOICE_MAIL`
@@ -31,10 +35,10 @@
 - `TASK_STATE`
 
 ### EXPLOSION
-`EXPLOSION AT <integer X> <integer Y> RANGE <integer> DAMAGE <integer> SIZE <integer>`
+`EXPLOSION AT <number> <number> RANGE <number> DAMAGE <number> SIZE <number>`
 
 ### SET_SCENARIO_FLAG
-`SET_SCENARIO_FLAG NAME <string>`
+`SET_SCENARIO_FLAG NAME <name>`
 
 ### TASK_STATE
-`TASK_STATE NUMBER <integer> [OPEN|COMPLETE]`
+`TASK_STATE NUMBER <number> <OPEN|COMPLETE>`
