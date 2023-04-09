@@ -1,8 +1,8 @@
 ## Conditions
 - `TIMER`
 - `RESEARCH_COMPLETE`
-- `LOW_UNIT_COUNT`
-- `HIGH_UNIT_COUNT`
+- [`LOW_UNIT_COUNT`](#unit_count)
+- [`HIGH_UNIT_COUNT`](#unit_count)
 - `BMU_COUNT`
 - `REACHED_LOCATION`
 - `VORTEX_FIRED`
@@ -30,9 +30,9 @@
 - `PLAY_ANIMATION`
 - `ACTIVATE_SQUADRONS`
 - `ENABLE_ACTION`
-- `EXPLOSION`
-- `SET_SCENARIO_FLAG`
-- `TASK_STATE`
+- [`EXPLOSION`](#explosion)
+- [`SET_SCENARIO_FLAG`](#set_scenario_flag)
+- [`TASK_STATE`](#task_state)
 
 ### EXPLOSION
 `EXPLOSION AT <number> <number> RANGE <number> DAMAGE <number> SIZE <number>`
