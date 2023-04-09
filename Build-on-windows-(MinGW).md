@@ -9,7 +9,7 @@
 ### Qt Creator
 We're gonna use Qt Creator for now.
 
-4. Download Qt creator for you platform: https://download.qt.io/official_releases/qtcreator/9.0/9.0.2/
+4. Download Qt Creator for you platform: https://download.qt.io/official_releases/qtcreator/9.0/9.0.2/
 5. Open the Preferences => Kits => Compilers. Manually add MinGW 64 C and C++ compilers. C compiler is C:\msys64\mingw64\bin\gcc.exe and C++ compiler is C:\msys64\mingw64\bin\g++.exe.
 
 ![image](https://user-images.githubusercontent.com/374839/222977897-df040912-8d2b-4078-9357-b16d1b900b03.png)
